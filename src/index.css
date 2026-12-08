@@ -1,3 +1,6 @@
+/* Load the public component styles in both the editor preview and live page. */
+@import "@yext/visual-editor/style.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
